@@ -1,5 +1,7 @@
 # 竖排中文文字水印工具
 
+[![CI](https://github.com/19X19BTR/vertical-text-watermark/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/vertical-text-watermark/actions/workflows/ci.yml)
+
 给短视频批量加**竖排中文水印**（一列字，从左上往下排），保留原音轨，纯 Python 实现，不依赖系统装 ffmpeg。
 
 写它的缘由：批量处理后台上传的短视频，需要统一角标，剪辑软件一个个加太慢，而且很容易忘。
